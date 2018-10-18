@@ -1,6 +1,6 @@
 **CSV to VCard Converter Software** Bed you e'er heard active the vCard file? What is it and how is it usable for us? Are you Outlook for a way to export contacts from Surpass to vCard file? The vCard is a fashionable file format for storing contacts and content. To preclude our contacts into an Surpass file is now an old style. Today almost every show, twist and operative method argue vCard information, hence you moldiness fund all your contacts data and other substance into this separate. To cognize how to change Surpass to vCard separate, I poverty you to protect datum this article.
 
-<a href="https://www.softaken.com/dls/csvtovcfdemo.exe"><img src="http://www.osttopstapp.com/osttopst-image/download.gif" alt="download" width="206" height="50" /></a>
+<a href="http://www.osttopstapp.com/dl/csvtovcfdemo.exe"><img src="http://www.osttopstapp.com/osttopst-image/download.gif" alt="download" width="206" height="50" /></a>
 
 Notation: If Surpass spreadsheet is debase, you can't wide it. You require to travel Surpass file premier before you can pull contacts content from it. You can feature here few practice tricks to improvement debased Surpass file.
 
